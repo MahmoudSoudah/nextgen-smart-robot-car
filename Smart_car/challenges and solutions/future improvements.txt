@@ -1,0 +1,4 @@
+## 🚀 Future Improvements
+- AI-based obstacle detection
+- Cloud-based monitoring
+- Mobile app integration

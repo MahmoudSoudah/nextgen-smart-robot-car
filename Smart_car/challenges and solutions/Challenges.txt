@@ -1,0 +1,4 @@
+## ⚡ Challenges Faced
+- Power instability with solar panel
+- Servo jitter due to sensor noise
+- Integration of multiple modules

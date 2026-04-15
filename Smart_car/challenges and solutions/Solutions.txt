@@ -1,0 +1,4 @@
+## ✅ Solutions
+- Added threshold filtering for LDR
+- Optimized servo movement logic
+- Modularized code structure

@@ -1,0 +1,16 @@
+🔧 Core Electronics
+ESP32 Dev Board
+ESP32-CAM (AI Thinker module)
+L298N Motor Driver
+DC Motors (x2 or x4)
+Servo Motor (SG90 or MG996R)
+🌞 Solar System
+Solar Panel (5V–6V recommended)
+Li-ion Battery (18650)
+👁 Sensors
+LDR Sensors (x2)
+Ultrasonic Sensor (HC-SR04)
+⚡ Power & Wiring
+Jumper wires
+Breadboard
+Switch
